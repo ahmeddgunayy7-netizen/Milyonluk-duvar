@@ -11,10 +11,20 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#24324b 0,transparent 38%),var(--bg);color:var(--ink);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
 a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:900;letter-spacing:-.7px;font-size:20px}.brand b{color:var(--lime)}.nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}.pill{display:inline-flex;border:1px solid #40503b;background:#202b20;color:var(--lime);padding:6px 11px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.4px}
 .hero{padding:62px 0 46px;display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}.eyebrow{color:var(--cyan);font-weight:800;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}h1{font-size:clamp(42px,6vw,70px);line-height:.99;letter-spacing:-3px;margin:16px 0 20px}.hero p{color:var(--muted);font-size:18px;max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:850;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:14px}.primary{background:var(--lime);color:#10150b}.secondary{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}.hero-card{background:linear-gradient(145deg,#1c2940,#111722);border:1px solid #344158;border-radius:24px;padding:24px;box-shadow:0 22px 70px #0006}.minihead{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;margin-bottom:17px}.big-number{font-size:34px;font-weight:900;letter-spacing:-1px}.big-number span{color:var(--lime)}.sub{font-size:12px;color:var(--muted)}
-section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}h2{font-size:clamp(27px,4vw,38px);letter-spacing:-1.3px;margin:0}h3{margin:0 0 8px}.muted{color:var(--muted)}.wall-shell{background:#111824;border:1px solid var(--line);border-radius:22px;padding:18px;overflow:hidden}.wall-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px;font-size:13px;color:var(--muted)}.wall{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;background:#080b11;padding:7px;border-radius:10px;aspect-ratio:20/10}.tile{border:0;border-radius:2px;background:#293447;min-width:0;cursor:pointer;transition:transform .12s,filter .12s}.tile:hover{filter:brightness(1.5);transform:scale(1.12);z-index:1}.tile:nth-child(7n){background:#32445b}.tile:nth-child(11n){background:#263a3d}.tile.selected{background:var(--lime)!important;outline:2px solid white;z-index:2}.tile.sold{cursor:not-allowed;background:linear-gradient(135deg,#6c4d91,#263c62)!important}.tile.sold:after{content:"";display:block;width:100%;height:100%;background:linear-gradient(135deg,transparent 45%,#ffffff22 46%,#ffffff22 53%,transparent 54%)}
-.wall-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:13px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;background:#293447}.dot.purple{background:#6c4d91}.dot.green{background:var(--lime)}
-.builder{display:grid;grid-template-columns:1fr 300px;gap:16px;margin-top:16px}.builder-panel,.price-card,.info-card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.sizes{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.size-btn{border:1px solid var(--line);background:#0e1420;color:var(--ink);padding:9px 12px;border-radius:9px;cursor:pointer}.size-btn.active{border-color:var(--lime);color:var(--lime)}.summary-line{display:flex;justify-content:space-between;margin:8px 0;color:var(--muted);font-size:14px}.total{font-size:28px;font-weight:900;color:var(--lime);margin:10px 0}.small{font-size:12px;color:var(--muted)}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.price-card{position:relative}.price-card.featured{border-color:#829e3e;box-shadow:inset 0 0 0 1px #829e3e}.price{font-size:30px;font-weight:900;margin:12px 0}.price small{font-size:13px;color:var(--muted);font-weight:600}.price-card ul{padding-left:18px;color:var(--muted);font-size:13px;min-height:72px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:var(--muted);font-weight:700}.field input,.field select,.field textarea{width:100%;background:#0d1320;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink);font:inherit}.field textarea{min-height:84px;resize:vertical}.notice{background:#20291d;border:1px solid #455936;color:#d9f5b1;padding:12px 14px;border-radius:12px;font-size:13px}.footer{padding:35px 0 55px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;margin-top:35px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--lime);color:#111;padding:11px 17px;border-radius:12px;font-weight:800;display:none;z-index:9;box-shadow:0 8px 30px #0008}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:36px}.builder{grid-template-columns:1fr}.price-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.nav a{margin-left:10px}.wall{gap:2px;padding:4px}.wall-shell{padding:10px}}
+section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}h2{font-size:clamp(27px,4vw,38px);letter-spacing:-1.3px;margin:0}h3{margin:0 0 8px}.muted{color:var(--muted)}.wall-shell{background:#111824;border:1px solid var(--line);border-radius:22px;padding:18px;overflow:hidden}.wall-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.wall-stage{position:relative}
+.wall{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;background:#080b11;padding:7px;border-radius:10px;aspect-ratio:20/10}
+.tile{border:0;border-radius:2px;background:#293447;min-width:0;cursor:pointer;transition:transform .12s,filter .12s;padding:0;position:relative}.tile:hover{filter:brightness(1.5);transform:scale(1.12);z-index:1}.tile:nth-child(7n){background:#32445b}.tile:nth-child(11n){background:#263a3d}.tile.selected{background:var(--lime)!important;outline:2px solid white;z-index:2}.tile.sold{cursor:not-allowed;background:linear-gradient(135deg,#6c4d91,#263c62)!important}.tile.sold:after{content:"";display:block;width:100%;height:100%;background:linear-gradient(135deg,transparent 45%,#ffffff22 46%,#ffffff22 53%,transparent 54%)}
+.custom-block{position:absolute;border:2px solid var(--lime);border-radius:4px;overflow:hidden;z-index:4;box-shadow:0 4px 16px #0009;background:#141a27}
+.custom-block img{width:100%;height:100%;object-fit:cover;display:block}
+.custom-block-label{position:absolute;inset:auto 0 0 0;background:rgba(11,14,22,.85);color:var(--ink);font-size:10px;padding:2px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wall-legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:13px;color:var(--muted);font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;background:#293447}.dot.purple{background:#6c4d91}.dot.green{background:var(--lime)}.dot.cyan{background:var(--cyan)}
+.builder{display:grid;grid-template-columns:1fr 320px;gap:16px;margin-top:16px}.builder-panel,.price-card,.info-card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px}.sizes{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.size-btn{border:1px solid var(--line);background:#0e1420;color:var(--ink);padding:9px 12px;border-radius:9px;cursor:pointer}.size-btn.active{border-color:var(--lime);color:var(--lime)}.summary-line{display:flex;justify-content:space-between;margin:8px 0;color:var(--muted);font-size:14px}.total{font-size:28px;font-weight:900;color:var(--lime);margin:10px 0}.small{font-size:12px;color:var(--muted)}
+.region-creator{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.region-creator .full{grid-column:1/-1}
+.region-creator input,.region-creator select{width:100%;background:#0d1320;border:1px solid var(--line);border-radius:10px;padding:9px 10px;color:var(--ink);font:inherit;font-size:13px}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.price-card{position:relative}.price-card.featured{border-color:#829e3e;box-shadow:inset 0 0 0 1px #829e3e}.price{font-size:30px;font-weight:900;margin:12px 0}.price small{font-size:13px;color:var(--muted);font-weight:600}.price-card ul{padding-left:18px;color:var(--muted);font-size:13px;min-height:72px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:var(--muted);font-weight:700}.field input,.field select,.field textarea{width:100%;background:#0d1320;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--ink);font:inherit}.field textarea{min-height:84px;resize:vertical}.notice{background:#20291d;border:1px solid #455936;color:#d9f5b1;padding:12px 14px;border-radius:12px;font-size:13px}.footer{padding:35px 0 55px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;margin-top:35px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--lime);color:#111;padding:11px 17px;border-radius:12px;font-weight:800;display:none;z-index:9;box-shadow:0 8px 30px #0008}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:36px}.builder{grid-template-columns:1fr}.price-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.nav a{margin-left:10px}.wall{gap:2px;padding:4px}.wall-shell{padding:10px}.region-creator{grid-template-columns:1fr}.region-creator .full{grid-column:auto}}
 @media(max-width:480px){.nav .links a:not(:last-child){display:none}h1{letter-spacing:-2px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero-card{padding:17px}}
 </style>
 </head>
@@ -34,35 +44,72 @@ section{padding:36px 0}.section-head{display:flex;justify-content:space-between;
   <div class="hero-card">
     <div class="minihead"><span>CANLI PROJE ÖNİZLEMESİ</span><span class="pill">İLK SÜRÜM</span></div>
     <div class="big-number">Bir duvar. <span>Binlerce fikir.</span></div>
-    <p class="sub">Her kutu bir reklam alanını temsil eder. Henüz örnek görünüm; gerçek satış ve yayın onayı manuel yürütülür.</p>
-    <div style="display:flex;gap:24px;margin-top:24px"><div><div class="big-number">20×10</div><div class="sub">Demo ızgara</div></div><div><div class="big-number">3</div><div class="sub">Alan paketi</div></div></div>
+    <p class="sub">Her kutu bir reklam alanını temsil eder. Kutu seçebilir, bölge oluşturabilir ve önizleme ekleyebilirsin.</p>
+    <div style="display:flex;gap:24px;margin-top:24px"><div><div class="big-number">20×10</div><div class="sub">Demo ızgara</div></div><div><div class="big-number" id="customRegionCount">0</div><div class="sub">Eklenen bölge</div></div></div>
   </div>
 </div>
 
 <section class="wrap" id="duvar">
-  <div class="section-head"><div><div class="eyebrow">01 / Duvarı keşfet</div><h2>Bir alan seç, yerini belirle.</h2></div><div class="muted" style="font-size:13px">Mor kutular örnek dolu alanlardır.</div></div>
+  <div class="section-head"><div><div class="eyebrow">01 / Duvarı keşfet</div><h2>Bir alan seç, yerini belirle.</h2></div><div class="muted" style="font-size:13px">Mor kutular örnek dolu alanlardır. Boş kutulara tıklayarak bölge seçebilirsin.</div></div>
   <div class="wall-shell">
     <div class="wall-top"><span>◉ MİLYONLUK DUVAR / DEMO</span><span id="selectionLabel">Henüz alan seçilmedi</span></div>
-    <div class="wall" id="wall" aria-label="Tıklanabilir reklam alanı ızgarası"></div>
-    <div class="wall-legend"><span><i class="dot"></i>Boş alan</span><span><i class="dot purple"></i>Örnek dolu alan</span><span><i class="dot green"></i>Seçtiğin alan</span></div>
+    <div class="wall-stage" id="wallStage">
+      <div class="wall" id="wall" aria-label="Tıklanabilir reklam alanı ızgarası"></div>
+    </div>
+    <div class="wall-legend">
+      <span><i class="dot"></i>Boş alan</span>
+      <span><i class="dot purple"></i>Örnek dolu alan</span>
+      <span><i class="dot green"></i>Seçtiğin bölge</span>
+      <span><i class="dot cyan"></i>Eklenen reklam bölgesi</span>
+    </div>
   </div>
   <div class="builder">
     <div class="builder-panel">
-      <h3>Reklam alanını belirle</h3>
-      <div class="muted" style="font-size:13px">Izgaradaki boş kutulara dokun. Alan büyüklüğünü seçerek fiyatı gör.</div>
+      <h3>Reklam bölgesini oluştur</h3>
+      <div class="muted" style="font-size:13px">Izgaradaki boş kutulara tıkla veya sürükle; 1 (1×1), 4 (2×2) veya 9 (3×3) kutuluk bölge seç.</div>
       <div class="sizes">
-        <button class="size-btn active" data-size="1">Küçük · 1 kutu</button>
-        <button class="size-btn" data-size="4">Orta · 4 kutu</button>
-        <button class="size-btn" data-size="9">Büyük · 9 kutu</button>
+        <button class="size-btn active" type="button" data-size="1">Küçük · 1 kutu (1×1)</button>
+        <button class="size-btn" type="button" data-size="4">Orta · 4 kutu (2×2)</button>
+        <button class="size-btn" type="button" data-size="9">Büyük · 9 kutu (3×3)</button>
       </div>
-      <div class="small">Bu sürümde seçim, talep oluşturmak için örnek önizlemedir. Birden fazla kutu seçimi otomatik blok yerleşimi garantilemez.</div>
+      <div class="small">Seçim kenarlara taştığında veya dolu kutuya denk geldiğinde uygun bölge otomatik kontrol edilir.</div>
+
+      <div class="region-creator">
+        <div>
+          <label class="small" for="regionTitle">Bölge / Marka Adı</label>
+          <input id="regionTitle" type="text" placeholder="Örn. Nova Piksel" maxlength="60">
+        </div>
+        <div>
+          <label class="small" for="regionPixelColor">Piksel / Blok Rengi</label>
+          <select id="regionPixelColor">
+            <option value="#c8ff55">Lime (#c8ff55)</option>
+            <option value="#69e4dc">Cyan (#69e4dc)</option>
+            <option value="#ff75ad">Pink (#ff75ad)</option>
+            <option value="#ffd166">Sarı (#ffd166)</option>
+          </select>
+        </div>
+        <div class="full">
+          <label class="small" for="regionImage">Görsel URL'si (isteğe bağlı)</label>
+          <input id="regionImage" type="url" placeholder="https://picsum.photos/200/200">
+        </div>
+        <div class="full">
+          <label class="small" for="regionUrl">Hedef Bağlantı (isteğe bağlı)</label>
+          <input id="regionUrl" type="url" placeholder="https://ornek.com">
+        </div>
+        <div class="full" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
+          <button class="btn primary" id="createRegionBtn" type="button">Reklam Bölgesi Oluştur</button>
+          <button class="btn secondary" id="clearRegionsBtn" type="button">Eklenenleri Temizle</button>
+        </div>
+      </div>
     </div>
+
     <div class="price-card">
       <div class="small">SEÇİLEN ALANIN ÖRNEK BEDELİ</div>
       <div class="total" id="selectedPrice">250 TL</div>
       <div class="summary-line"><span>Alan</span><b id="selectedSize">1 kutu</b></div>
+      <div class="summary-line"><span>Koordinat</span><b id="selectedCoords">-</b></div>
       <div class="summary-line"><span>Durum</span><b>Talep aşaması</b></div>
-      <a class="btn primary" style="width:100%;margin-top:12px" href="#basvuru">Bu alanı talep et ↗</a>
+      <a class="btn primary" style="width:100%;margin-top:12px" href="#basvuru" id="useSelectionInFormBtn">Bu alanı talep et ↗</a>
     </div>
   </div>
 </section>
@@ -85,6 +132,7 @@ section{padding:36px 0}.section-head{display:flex;justify-content:space-between;
       <input type="hidden" name="_subject" value="Milyonluk Duvar — Yeni reklam talebi">
       <input type="hidden" name="_template" value="table">
       <input type="text" name="_honey" style="display:none">
+      <input type="hidden" id="selectedRegionInput" name="Seçilen bölge" value="">
       <div class="field"><label for="name">Ad / işletme adı *</label><input id="name" name="İşletme veya ad" required maxlength="80" placeholder="Örn. Mavi Kahve"></div>
       <div class="field"><label for="contact">İletişim (telefon veya e-posta) *</label><input id="contact" name="Müşteri iletişim bilgisi" required maxlength="100" placeholder="İletişim bilgin"></div>
       <div class="field"><label for="package">Alan paketi</label><select id="package" name="Talep edilen paket"><option value="Küçük — 250 TL">Küçük — 250 TL</option><option value="Orta — 500 TL">Orta — 500 TL</option><option value="Büyük — 1.000 TL">Büyük — 1.000 TL</option></select></div>
@@ -105,24 +153,241 @@ section{padding:36px 0}.section-head{display:flex;justify-content:space-between;
 </footer>
 <div class="toast" id="toast">Kopyalandı!</div>
 <script>
-const wall=document.getElementById('wall');
-const sold=new Set([12,13,32,33,52,53,74,75,76,95,115,116,157,177,178,198,199,200,241,242,262,282,302,322,342,343]);
-let selected=null, areaSize=1;
-for(let i=0;i<200;i++){
- const b=document.createElement('button');b.className='tile';b.type='button';b.setAttribute('aria-label',`Reklam kutusu ${i+1}`);
- if(sold.has(i)){b.classList.add('sold');b.title='Örnek dolu alan';}
- b.addEventListener('click',()=>{
-   if(sold.has(i)){toast('Bu kutu demo amaçlı dolu gösteriliyor.');return;}
-   selected=i;document.querySelectorAll('.tile.selected').forEach(x=>x.classList.remove('selected'));
-   b.classList.add('selected');document.getElementById('selectionLabel').textContent=`Seçilen kutu: ${i+1}`;
- });
- wall.appendChild(b);
+const COLS = 20, ROWS = 10;
+const wall = document.getElementById('wall');
+const wallStage = document.getElementById('wallStage');
+const sold = new Set([12,13,32,33,52,53,74,75,76,95,115,116,157,177,178,198,199,200,241,242,262,282,302,322,342,343]);
+
+let areaSize = 1;
+let selectedIndices = [];
+let customRegions = JSON.parse(localStorage.getItem('milyonluk_duvar_regions_v1') || '[]');
+let isPointerSelecting = false;
+
+const sizeDimensions = {
+  1: { w: 1, h: 1, price: 250, pkg: 'Küçük — 250 TL' },
+  4: { w: 2, h: 2, price: 500, pkg: 'Orta — 500 TL' },
+  9: { w: 3, h: 3, price: 1000, pkg: 'Büyük — 1.000 TL' }
+};
+
+function idxToRC(idx) {
+  return { r: Math.floor(idx / COLS), c: idx % COLS };
 }
-document.querySelectorAll('.size-btn').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.size-btn').forEach(x=>x.classList.remove('active'));btn.classList.add('active');areaSize=Number(btn.dataset.size);
- const prices={1:250,4:500,9:1000};document.getElementById('selectedPrice').textContent=prices[areaSize].toLocaleString('tr-TR')+' TL';document.getElementById('selectedSize').textContent=areaSize+' kutu';
+
+function rcToIdx(r, c) {
+  return r * COLS + c;
+}
+
+function isIndexBlocked(idx) {
+  if (sold.has(idx)) return true;
+  return customRegions.some(reg => reg.indices.includes(idx));
+}
+
+function getRegionIndices(anchorIdx, size) {
+  const dim = sizeDimensions[size] || sizeDimensions[1];
+  const { r, c } = idxToRC(anchorIdx);
+  if (r + dim.h > ROWS || c + dim.w > COLS) return null;
+
+  const indices = [];
+  for (let dr = 0; dr < dim.h; dr++) {
+    for (let dc = 0; dc < dim.w; dc++) {
+      const idx = rcToIdx(r + dr, c + dc);
+      if (isIndexBlocked(idx)) return null;
+      indices.push(idx);
+    }
+  }
+  return { indices, r, c, w: dim.w, h: dim.h };
+}
+
+function syncFormWithSelection(region) {
+  const pkgSelect = document.getElementById('package');
+  const selInput = document.getElementById('selectedRegionInput');
+  const dim = sizeDimensions[areaSize] || sizeDimensions[1];
+  pkgSelect.value = dim.pkg;
+
+  if (!region) {
+    selInput.value = '';
+    return;
+  }
+  selInput.value = `Kutu #${region.indices[0] + 1} (${region.w}×${region.h}, ${region.indices.length} kutu)`;
+}
+
+function applySelection(anchorIdx) {
+  const region = getRegionIndices(anchorIdx, areaSize);
+  if (!region) {
+    toast('Seçilen bölge dolu kutulara veya kenara taşıyor.');
+    return;
+  }
+  selectedIndices = region.indices;
+  document.querySelectorAll('.tile.selected').forEach(x => x.classList.remove('selected'));
+  selectedIndices.forEach(idx => {
+    const tile = wall.children[idx];
+    if (tile) tile.classList.add('selected');
+  });
+  document.getElementById('selectionLabel').textContent =
+    `Seçilen bölge: #${anchorIdx + 1} (${region.w}×${region.h} · ${selectedIndices.length} kutu)`;
+  document.getElementById('selectedCoords').textContent = `Satır ${region.r + 1}, Sütun ${region.c + 1}`;
+  syncFormWithSelection(region);
+}
+
+function renderCustomRegions() {
+  wallStage.querySelectorAll('.custom-block').forEach(el => el.remove());
+  const wallRect = wall.getBoundingClientRect();
+  const stageRect = wallStage.getBoundingClientRect();
+  if (!wallRect.width || !wallRect.height) return;
+
+  const offsetX = wallRect.left - stageRect.left;
+  const offsetY = wallRect.top - stageRect.top;
+  const cellW = wallRect.width / COLS;
+  const cellH = wallRect.height / ROWS;
+
+  customRegions.forEach(reg => {
+    const block = document.createElement('div');
+    block.className = 'custom-block';
+    block.style.left = (offsetX + reg.c * cellW) + 'px';
+    block.style.top = (offsetY + reg.r * cellH) + 'px';
+    block.style.width = (reg.w * cellW) + 'px';
+    block.style.height = (reg.h * cellH) + 'px';
+    block.style.borderColor = reg.color || '#69e4dc';
+    block.style.background = reg.color || '#69e4dc';
+    block.title = `${reg.title} (${reg.w}×${reg.h})`;
+
+    if (reg.image) {
+      const img = document.createElement('img');
+      img.src = reg.image;
+      img.alt = reg.title;
+      img.onerror = () => img.remove();
+      block.appendChild(img);
+    }
+
+    const label = document.createElement('div');
+    label.className = 'custom-block-label';
+    label.textContent = reg.title;
+    block.appendChild(label);
+
+    if (reg.url) {
+      block.style.cursor = 'pointer';
+      block.addEventListener('click', () => window.open(reg.url, '_blank', 'noopener,noreferrer'));
+    }
+
+    wallStage.appendChild(block);
+  });
+
+  document.getElementById('customRegionCount').textContent = String(customRegions.length);
+  localStorage.setItem('milyonluk_duvar_regions_v1', JSON.stringify(customRegions));
+}
+
+for (let i = 0; i < COLS * ROWS; i++) {
+  const b = document.createElement('button');
+  b.className = 'tile';
+  b.type = 'button';
+  b.setAttribute('aria-label', `Reklam kutusu ${i + 1}`);
+  if (sold.has(i)) {
+    b.classList.add('sold');
+    b.title = 'Örnek dolu alan';
+  }
+  b.addEventListener('pointerdown', () => {
+    if (sold.has(i)) {
+      toast('Bu kutu demo amaçlı dolu gösteriliyor.');
+      return;
+    }
+    isPointerSelecting = true;
+    applySelection(i);
+  });
+  b.addEventListener('pointerenter', () => {
+    if (!isPointerSelecting || sold.has(i)) return;
+    applySelection(i);
+  });
+  wall.appendChild(b);
+}
+
+window.addEventListener('pointerup', () => {
+  isPointerSelecting = false;
+});
+
+document.querySelectorAll('.size-btn').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.size-btn').forEach(x => x.classList.remove('active'));
+  btn.classList.add('active');
+  areaSize = Number(btn.dataset.size);
+  const dim = sizeDimensions[areaSize] || sizeDimensions[1];
+  document.getElementById('selectedPrice').textContent = dim.price.toLocaleString('tr-TR') + ' TL';
+  document.getElementById('selectedSize').textContent = `${areaSize} kutu (${dim.w}×${dim.h})`;
+  if (selectedIndices.length) {
+    applySelection(selectedIndices[0]);
+  } else {
+    syncFormWithSelection(null);
+  }
 }));
-function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
-// FormSubmit, formu doğrudan e-posta hizmetine gönderir. İlk kullanımda alıcı adresini doğrulamak gerekir.
+
+document.getElementById('createRegionBtn').addEventListener('click', () => {
+  if (!selectedIndices.length) {
+    toast('Önce duvardan bir kutu veya bölge seç.');
+    return;
+  }
+  const region = getRegionIndices(selectedIndices[0], areaSize);
+  if (!region) {
+    toast('Bu bölge şu an yerleştirilemez.');
+    return;
+  }
+
+  const titleInput = document.getElementById('regionTitle');
+  const colorInput = document.getElementById('regionPixelColor');
+  const imageInput = document.getElementById('regionImage');
+  const urlInput = document.getElementById('regionUrl');
+
+  const title = titleInput.value.trim() || `Bölge #${customRegions.length + 1}`;
+  const image = imageInput.value.trim();
+  const url = urlInput.value.trim();
+  const color = colorInput.value;
+
+  customRegions.push({
+    id: crypto.randomUUID(),
+    title,
+    color,
+    image: image.startsWith('http') ? image : '',
+    url: url.startsWith('http') ? url : '',
+    r: region.r,
+    c: region.c,
+    w: region.w,
+    h: region.h,
+    indices: region.indices
+  });
+
+  // Form alanlarını da otomatik doldurarak kolaylık sağla
+  const nameField = document.getElementById('name');
+  const linkField = document.getElementById('link');
+  if (!nameField.value.trim()) nameField.value = title;
+  if (url && !linkField.value.trim()) linkField.value = url;
+
+  selectedIndices = [];
+  document.querySelectorAll('.tile.selected').forEach(x => x.classList.remove('selected'));
+  document.getElementById('selectionLabel').textContent = 'Bölge duvara eklendi';
+  document.getElementById('selectedCoords').textContent = '-';
+  titleInput.value = '';
+  imageInput.value = '';
+  urlInput.value = '';
+
+  renderCustomRegions();
+  toast('Reklam bölgesi oluşturuldu ve duvara eklendi.');
+});
+
+document.getElementById('clearRegionsBtn').addEventListener('click', () => {
+  customRegions = [];
+  localStorage.removeItem('milyonluk_duvar_regions_v1');
+  renderCustomRegions();
+  toast('Eklenen reklam bölgeleri temizlendi.');
+});
+
+window.addEventListener('resize', renderCustomRegions);
+
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2200);
+}
+
+renderCustomRegions();
 </script>
-</body></html>
+</body>
+</html>
