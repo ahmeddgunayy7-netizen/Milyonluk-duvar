@@ -46,14 +46,19 @@
       align-items: center;
       gap: 10px;
     }
-    .btn-link {
-      text-decoration: none;
-      padding: 9px 14px;
+    button {
+      padding: 10px 16px;
+      border: none;
       border-radius: 8px;
-      background: #111;
-      color: #fff;
+      cursor: pointer;
       font-weight: 600;
       font-size: 14px;
+      background: #111;
+      color: #fff;
+    }
+    button.secondary {
+      background: #e5e7eb;
+      color: #111;
     }
     .board-scroll {
       width: 100%;
@@ -109,66 +114,6 @@
       color: #555;
       text-align: center;
     }
-    section#basvuru {
-      width: 100%;
-      max-width: 1000px;
-      background: #fff;
-      padding: 22px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-    }
-    section#basvuru h2 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-size: 20px;
-    }
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-top: 14px;
-    }
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
-    input {
-      width: 100%;
-      padding: 10px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
-      font-size: 14px;
-    }
-    button {
-      padding: 10px 16px;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 14px;
-      background: #111;
-      color: #fff;
-    }
-    button.secondary {
-      background: #e5e7eb;
-      color: #111;
-    }
-    .form-footer {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-top: 16px;
-    }
-    .status-msg {
-      font-size: 13px;
-      color: #15803d;
-      font-weight: 600;
-      min-height: 20px;
-    }
   </style>
 </head>
 <body>
@@ -182,7 +127,6 @@
       <span>Gelir: $<strong id="revenueCount">0</strong></span>
     </div>
     <div class="nav-actions">
-      <a href="#basvuru" class="btn-link">Reklam Başvurusu</a>
       <button id="resetDemoBtn" class="secondary" type="button">Sıfırla</button>
     </div>
   </header>
@@ -195,41 +139,8 @@
   </div>
 
   <p class="hint">
-    Duvar üzerinde sürükleyerek en az <strong>10×10 piksel</strong> (100 piksel = $100) alan seçin. Seçim sonrası otomatik olarak <strong>#basvuru</strong> alanına inebilirsiniz.
+    Duvar üzerinde sürükleyerek en az <strong>10×10 piksel</strong> (100 piksel = $100) alan seçebilirsiniz.
   </p>
-
-  <section id="basvuru">
-    <h2>Reklam Alanı Başvurusu (#basvuru)</h2>
-    <p id="selectionSummary" style="font-size: 14px; color: #444; margin: 0;">
-      Henüz alan seçilmedi. Varsayılan örnek alan: <strong>(0, 0) — 100×100 px ($10.000)</strong> veya duvar üzerinden sürükleyerek alan seçin.
-    </p>
-
-    <form id="adForm" class="form-grid">
-      <div>
-        <label for="adTitle">Marka / Başlık</label>
-        <input id="adTitle" type="text" placeholder="Örn: Marka Adı" required />
-      </div>
-      <div>
-        <label for="adUrl">Hedef Bağlantı (https://...)</label>
-        <input id="adUrl" type="url" placeholder="https://ornek.com" required />
-      </div>
-      <div>
-        <label for="adImage">Görsel URL'si (https://...)</label>
-        <input id="adImage" type="url" placeholder="https://picsum.photos/200/200" required />
-      </div>
-      <div>
-        <label for="adContact">İletişim (E-posta veya Telefon)</label>
-        <input id="adContact" type="text" placeholder="iletisim@ornek.com" />
-      </div>
-    </form>
-
-    <div class="form-footer">
-      <div id="statusMsg" class="status-msg"></div>
-      <div style="display: flex; gap: 10px;">
-        <button id="submitAdBtn" type="button">Alanı Yerleştir (Demo)</button>
-      </div>
-    </div>
-  </section>
 
   <script>
     const BOARD_SIZE = 1000;
@@ -240,13 +151,6 @@
     const selectionBox = document.getElementById("selectionBox");
     const soldCountEl = document.getElementById("soldCount");
     const revenueCountEl = document.getElementById("revenueCount");
-    const selectionSummary = document.getElementById("selectionSummary");
-    const statusMsg = document.getElementById("statusMsg");
-
-    const adTitleInput = document.getElementById("adTitle");
-    const adUrlInput = document.getElementById("adUrl");
-    const adImageInput = document.getElementById("adImage");
-    const adContactInput = document.getElementById("adContact");
 
     let blocks = JSON.parse(localStorage.getItem("milyonluk_duvar_v1") || "[]");
     let isDragging = false;
@@ -264,13 +168,6 @@
         r1.y + r1.h <= r2.y ||
         r2.y + r2.h <= r1.y
       );
-    }
-
-    function updateSummary() {
-      const pixels = selectedRect.w * selectedRect.h;
-      const price = pixels * PRICE_PER_PIXEL;
-      selectionSummary.innerHTML =
-        `Seçili Alan: Konum <strong>(${selectedRect.x}, ${selectedRect.y})</strong> | Boyut <strong>${selectedRect.w}×${selectedRect.h} px</strong> (${pixels} piksel) | Tutar: <strong>$${price.toLocaleString("en-US")}</strong>`;
     }
 
     function renderBlocks() {
@@ -357,16 +254,10 @@
       if (!draft || draft.w < STEP || draft.h < STEP) return;
 
       if (blocks.some(b => overlaps(draft, b))) {
-        statusMsg.style.color = "#b91c1c";
-        statusMsg.textContent = "Seçilen alan başka bir reklamla çakışıyor.";
         return;
       }
 
       selectedRect = draft;
-      statusMsg.style.color = "#15803d";
-      statusMsg.textContent = "";
-      updateSummary();
-      document.getElementById("basvuru").scrollIntoView({ behavior: "smooth" });
     }
 
     board.addEventListener("mousedown", (e) => {
@@ -387,55 +278,12 @@
     }, { passive: true });
     window.addEventListener("touchend", endDrag);
 
-    document.getElementById("submitAdBtn").addEventListener("click", () => {
-      const title = adTitleInput.value.trim();
-      const url = adUrlInput.value.trim();
-      const image = adImageInput.value.trim();
-      const contact = adContactInput.value.trim();
-
-      if (!title || !url.startsWith("http") || !image.startsWith("http")) {
-        statusMsg.style.color = "#b91c1c";
-        statusMsg.textContent = "Lütfen başlık ve geçerli http(s) bağlantı/görsel adresi girin.";
-        return;
-      }
-
-      if (blocks.some(b => overlaps(selectedRect, b))) {
-        statusMsg.style.color = "#b91c1c";
-        statusMsg.textContent = "Bu alan dolu. Duvar üzerinden boş bir alan seçin.";
-        return;
-      }
-
-      blocks.push({
-        id: crypto.randomUUID(),
-        x: selectedRect.x,
-        y: selectedRect.y,
-        w: selectedRect.w,
-        h: selectedRect.h,
-        title,
-        url,
-        image,
-        contact
-      });
-
-      adTitleInput.value = "";
-      adUrlInput.value = "";
-      adImageInput.value = "";
-      adContactInput.value = "";
-
-      statusMsg.style.color = "#15803d";
-      statusMsg.textContent = "Reklam bloğu bu tarayıcıda demo olarak eklendi.";
-      renderBlocks();
-    });
-
     document.getElementById("resetDemoBtn").addEventListener("click", () => {
       blocks = [];
       localStorage.removeItem("milyonluk_duvar_v1");
-      statusMsg.style.color = "#15803d";
-      statusMsg.textContent = "Demo verileri sıfırlandı.";
       renderBlocks();
     });
 
-    updateSummary();
     renderBlocks();
   </script>
 </body>
